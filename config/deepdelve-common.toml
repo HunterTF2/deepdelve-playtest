@@ -166,6 +166,8 @@
 [weather]
 	#Client, master switch: off hides ALL of the weather's looks and leaves the weather itself running. No fog, dust or whiteout closing in, no storms, dust walls or fog banks on the horizon, no gloom under cloud, no shader-pack storms or clouds of ours, no wind slant or drift, no hail, no drought or wet-spell tints; the sky is vanilla's, with vanilla's rain where it rains. Rain, wind, hail damage, sandstorms and the rest still happen. The switches below are for picking parts when this is on (weather/WeatherConfig#visuals)
 	visuals = false
+	#Client: storms, dust walls and fog banks drawn on the horizon (weather/client/StormVisuals)
+	horizonVisuals = true
 	#Severe winds push exposed players and mobs (weather/WindEffects)
 	windPush = true
 	#Strong winds make arrows, thrown things and dropped items drift (weather/WindEffects)
@@ -198,8 +200,6 @@
 	villagersShelter = true
 	#Client: fog, dust and whiteouts close in your view (weather/client/FogClient; mobs' sight is mobsLoseSight)
 	fogVisuals = true
-	#Client: storms, dust walls and fog banks drawn on the horizon (weather/client/StormVisuals)
-	horizonVisuals = true
 	#Client: the sound of the wind (weather/client/WindSound)
 	windSound = true
 	#Client: how far round you falling rain and snow are drawn, blocks (vanilla's Weather Radius setting is at most 10; the larger of the two is used; mixin/WeatherEffectRendererMixin)

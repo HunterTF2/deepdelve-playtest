@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/.deepdelve-abilities.toml.defaults"
-hash = "fa1d5a4e5dcd33e1d6a5d9fa78240bc8a49f92f1d61f0bbe8648b364654b57bc"
+hash = "859cab1abd374ba2a09bcdf77eb4ac4c751aab0175054e8734efa4019424275c"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "68eca17b9c30b577d1285fc86d16bfd5a138721a394363c1b398cdd2b5d41f27"
+hash = "90aa9ad0b78fe8f1ecf662b94a3b5fce81005c1ecf8e67ca888d13883bc11861"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -64,7 +64,7 @@ hash = "40a373135db8bf7c7b6dcdd71e55a54ef049072540e6178de5892a53e2825aaa"
 
 [[files]]
 file = "config/deepdelve-common.toml"
-hash = "7ad5fea5c8ead023c05a498de8cf196c1379584e20f4d3aa836f696d88515a89"
+hash = "bc6110c9138ec0e6fe854e85527158b25867de229adc4947481749eb63b96c31"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
@@ -228,7 +228,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "43ade87fb8b7f8fa5eba782089c169d07a561fc5ac908cfe213e806809fdd45b"
+hash = "b76b86fc0e1c148f0cb8e0836be0a2f3dad2045c0dbb2a638d6be134b31b603f"
 metafile = true
 
 [[files]]
