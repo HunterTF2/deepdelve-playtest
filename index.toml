@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "2057c7cf279ee55b42ce041d165d79d8fa237e1b1c89a09dd0843285906b8d30"
+hash = "0f93e47c667d69b595bfe7a33718120ee9796c97549eab3441ad2097b54b15b9"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -56,7 +56,7 @@ preserve = true
 
 [[files]]
 file = "config/deepdelve-common.toml"
-hash = "17459c2592120220bb9933d2f463ebb2c0b07b4910500b2691f41fe0991c0696"
+hash = "9cd334f22a84b446c90348df3def1fa42c3f98ba6c9e3c33371d9b4f8b4220ca"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
@@ -220,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "9240e76fd354c409b83e3a6ae9d36923da98dae9a840d4fa73b5151de075cffc"
+hash = "47d1332fcb2d2c1b22e60120a053816fd63bf683d9d13182e00f89a7241a0097"
 metafile = true
 
 [[files]]
@@ -241,11 +241,6 @@ metafile = true
 [[files]]
 file = "mods/ferritecore-9-0-0-neoforge.pw.toml"
 hash = "ecd9e70faca5584f8cb488905c333f9eeef03193674f03692a7bb32f1283fcdc"
-metafile = true
-
-[[files]]
-file = "mods/fp-pal-1-1-1-neoforge-26-2.pw.toml"
-hash = "7764d51300b40886c588f4501c43556d245c68702b584da6ad2483f20e6ecb17"
 metafile = true
 
 [[files]]

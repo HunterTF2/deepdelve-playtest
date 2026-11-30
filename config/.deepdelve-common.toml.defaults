@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Mon Nov 30 12:43:53 EST 2026
+#Mon Nov 30 18:21:59 EST 2026
 combat.aimGrace=20.0
 combat.blastHeat=true
 combat.debugDamageComponents=false
@@ -125,6 +125,7 @@ weather.spellTints=true
 weather.stormCellDetail=1.0
 weather.stormCulling=true
 weather.stormFadeSeconds=2.0
+weather.stormGpuCells=true
 weather.stormTraceBudgetMs=2.0
 weather.stormsHideUnderground=true
 weather.villagersShelter=true

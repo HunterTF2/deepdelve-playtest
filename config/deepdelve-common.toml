@@ -313,6 +313,10 @@
 	humidityEffects = true
 	#Client: with Iris, patch Complementary-family shader packs (Reimagined, Unbound, Euphoria Patches) as they load so they show our weather and moon: eclipses, the moon's light and colour, wind on plants, our fog, drought, clouds (compat/iris/PackPatches; reload the pack after changing)
 	shaderPackPatches = true
+	#Client, performance: the storm clouds' cells are built into a buffer on the graphics card once a
+	#second and only drawn each frame (weather/client/StormCellsGpu), not rebuilt every frame. Off: the old
+	#way, every frame on the CPU (if the new way ever draws wrong)
+	stormGpuCells = true
 
 	#Client, shader packs: how storms are built into a patched pack's clouds (compat/iris/ShaderStorms, PackPatches). Read live, so they can be tuned without a restart
 	[weather.shaderStorms]
