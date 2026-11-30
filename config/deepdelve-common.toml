@@ -33,6 +33,11 @@
 	#Whether carrying hot metal hurts (tongs in the off hand, Fire Resistance
 	#and creative mode protect)
 	hotItemsBurn = true
+	#Whether a Foundry's lining cracks from thermal shock (foundry/LiningCracks): heated past
+	#1000 C and let go cold below 300 C, each block of its shell may crack, and a third crack
+	#spalls the block away. Mullite never cracks. Off (Hunter, 2026-11-29): no new cracks, and
+	#cracks already there stop showing (kept, should it be turned on again)
+	foundryThermalShock = false
 
 #Seasons (docs/Seasons.md)
 [seasons]
@@ -61,7 +66,7 @@
 	#torches and candles, snares. Machines, smelting and weather don't
 	# Default: 1.0
 	# Range: 0.25 ~ 10.0
-	dayLength = 1.0
+	dayLength = 2.0
 
 #Combat
 [combat]
@@ -261,9 +266,9 @@
 		cloudHeightVariance = 64.0
 		#Shader packs: spread a flat anvil sheet at the top of a storm's or super front's towers. Off for now: it floated apart from the towers below it
 		stormAnvils = false
-		#Reimagined, for finding faults: 1 tints each cloud by what made it (white the pack's own layer, green a floating fair-weather cell, red a storm's deck, orange a storm tower); 2 as 1, and paints a spot straight overhead: magenta if the pack is given no storms, else its red is the rain over you and its green our cloud over you. 3 as 1 with no cloud undersides at all (for telling whether the blur under a cover comes from them). 0 off. Read live
+		#Reimagined, for finding faults: 1 tints each cloud by what made it (white the pack's own layer, green a floating fair-weather cell, red a storm's deck, orange a storm tower); 2 as 1, and paints a spot straight overhead: magenta if the pack is given no storms, else its red is the rain over you and its green our cloud over you. 3 as 1 with no cloud undersides at all (for telling whether the blur under a cover comes from them). 4 (any pack, or none): tints each storm's cloud by which of the 8 systems given to the pack made it, and the game draws every system's outline in the same colours (a tall fence where its rain shows, a band where its cloud ends; white for systems past the 8 the pack is given, or would be with the pack off), so where the pack puts a storm can be set against where the game does (compat/iris/ShaderDebug; /shaderdebug view 4). 0 off. Read live
 		# Default: 0
-		# Range: 0 ~ 3
+		# Range: 0 ~ 4
 		debugView = 0
 
 #The moon (docs/Moon.md): its phases and events, all on by default

@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Sat Nov 28 04:20:46 EST 2026
+#Mon Nov 30 03:04:20 EST 2026
 combat.aimGrace=20.0
 combat.blastHeat=true
 combat.debugDamageComponents=false
@@ -15,6 +15,7 @@ effectDisplay.vanillaSwirls=false
 fluids.experimentalFiniteFluids=true
 fluids.rainRefillsWater=true
 fluids.waterEvaporates=true
+heat.foundryThermalShock=false
 heat.hotItemsBurn=true
 heat.kilnLiningLimit=1150
 hudLayout.airBar.shown=true
@@ -63,6 +64,8 @@ moon.lunarEclipses=true
 moon.phaseLight=true
 moon.solarEclipses=true
 moon.supermoons=true
+playtest.noMovementChecks=false
+playtest.swingThroughPlants=false
 seasons.dayLength=1.0
 seasons.daylightSwing=3.0
 seasons.daysPerSeason=14
