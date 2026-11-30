@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Mon Nov 30 03:04:20 EST 2026
+#Mon Nov 30 03:53:17 EST 2026
 combat.aimGrace=20.0
 combat.blastHeat=true
 combat.debugDamageComponents=false
@@ -70,6 +70,7 @@ seasons.dayLength=1.0
 seasons.daylightSwing=3.0
 seasons.daysPerSeason=14
 seasons.enabled=true
+seasons.rotDoublingDegrees=25.0
 seasons.summerRise=15.0
 seasons.winterDrop=25.0
 sleep.experimentalSleepCatchUp=true

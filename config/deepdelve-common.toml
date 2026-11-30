@@ -67,6 +67,12 @@
 	# Default: 1.0
 	# Range: 0.25 ~ 10.0
 	dayLength = 2.0
+	#Food rots twice as fast for every this many degrees C the season is warmer (and half as fast
+	#colder), by the season's full swing (food/SpoilageClock). 25 with the defaults: 1.5x at
+	#mid-summer, 0.5x at mid-winter. Higher is gentler
+	# Default: 25.0
+	# Range: 1.0 ~ 1000.0
+	rotDoublingDegrees = 25.0
 
 #Combat
 [combat]
