@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Mon Nov 30 03:53:17 EST 2026
+#Mon Nov 30 12:43:53 EST 2026
 combat.aimGrace=20.0
 combat.blastHeat=true
 combat.debugDamageComponents=false
@@ -73,7 +73,14 @@ seasons.enabled=true
 seasons.rotDoublingDegrees=25.0
 seasons.summerRise=15.0
 seasons.winterDrop=25.0
+sleep.bedButtons=true
 sleep.experimentalSleepCatchUp=true
+sleep.eyelids=true
+sleep.eyelidsCloseAfterSeconds=1.5
+sleep.eyelidsCloseSeconds=1.5
+sleep.eyelidsOpenSeconds=1.5
+sleep.eyesShutForReplay=false
+sleep.morningHoldSeconds=1.0
 statusStrip.enabled=true
 statusStrip.perRow=4
 traitHud.anchor=HOTBAR_LEFT
@@ -94,7 +101,11 @@ weather.horizonVisuals=true
 weather.humidityEffects=true
 weather.mobsLoseSight=true
 weather.overcastShadesUndead=true
+weather.rainGridTicks=10
+weather.rainLodFar=24
+weather.rainLodNear=16
 weather.rainRadius=32
+weather.sampleMemoTicks=20
 weather.sandDrifts=true
 weather.shaderPackPatches=true
 weather.shaderStorms.cloudCover=1.0
@@ -109,7 +120,13 @@ weather.shaderStorms.shaftOpacity=0.6
 weather.shaderStorms.stormAnvils=false
 weather.shaderStorms.towerHeight=1.0
 weather.spellEffects=true
+weather.spellTintGrid=true
 weather.spellTints=true
+weather.stormCellDetail=1.0
+weather.stormCulling=true
+weather.stormFadeSeconds=2.0
+weather.stormTraceBudgetMs=2.0
+weather.stormsHideUnderground=true
 weather.villagersShelter=true
 weather.visuals=true
 weather.windChill=true

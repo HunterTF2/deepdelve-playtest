@@ -172,13 +172,44 @@
 	#move (thirst and hunger at half the resting rate). Off: sleep skips the night as in
 	#vanilla, and anything that runs on ticks loses it.
 	experimentalSleepCatchUp = true
+	#In bed your eyes close: lids come in from the top and bottom of the screen, in place of
+	#vanilla's fade to dark. Leaving the bed with them shut opens them first. When the night is
+	#slept through you stay in bed, eyes shut, while the world is redrawn; then they open and
+	#you get up. Off: vanilla's fade, and everyone gets up the moment the night is skipped.
+	#The server's setting decides whether the morning waits; each player's whether their eyes close.
+	eyelids = true
+	#Seconds in bed before your eyes start to close (the night is skipped after 5)
+	# Default: 1.5
+	# Range: 0.0 ~ 4.0
+	eyelidsCloseAfterSeconds = 1.5
+	#Seconds your eyes take to close
+	# Default: 1.5
+	# Range: 0.1 ~ 4.0
+	eyelidsCloseSeconds = 1.5
+	#Seconds your eyes take to open, in the morning or when you leave the bed yourself
+	# Default: 1.5
+	# Range: 0.1 ~ 4.0
+	eyelidsOpenSeconds = 1.5
+	#In the morning, the least time your eyes stay shut once the world starts redrawing behind
+	#them (longer if it's still redrawing, up to 8 seconds)
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	morningHoldSeconds = 1.0
+	#In the morning your eyes stay shut until the night's replay (experimentalSleepCatchUp) has
+	#caught the world up, its progress on the action bar over the dark; then they open. Up to 90
+	#seconds; Leave Bed still gets you up whenever you like. Off: they open once the world is
+	#redrawn, and the replay finishes while you're up. The server's setting decides.
+	eyesShutForReplay = false
+	#Lying in bed isn't sleeping: in bed you get "Sleep for X hours" (unlocked after 5 seconds) and
+	#"Exit your bed" buttons, with how long until you're fully rested and how many have voted to
+	#sleep. Only those who press Sleep count toward the sleeping percentage; getting up takes the
+	#vote back. Off: vanilla's in-bed screen, and lying down counts as sleeping.
+	bedButtons = true
 
 #Weather (docs/Weather.md): switches for its parts, all on by default
 [weather]
-	#Client, master switch: off hides ALL of the weather's looks and leaves the weather itself running. No fog, dust or whiteout closing in, no storms, dust walls or fog banks on the horizon, no gloom under cloud, no shader-pack storms or clouds of ours, no wind slant or drift, no hail, no drought or wet-spell tints; the sky is vanilla's, with vanilla's rain where it rains. Rain, wind, hail damage, sandstorms and the rest still happen. The switches below are for picking parts when this is on (weather/WeatherConfig#visuals)
-	visuals = false
 	#Client: storms, dust walls and fog banks drawn on the horizon (weather/client/StormVisuals)
-	horizonVisuals = true
+	horizonVisuals = false
 	#Severe winds push exposed players and mobs (weather/WindEffects)
 	windPush = true
 	#Strong winds make arrows, thrown things and dropped items drift (weather/WindEffects)
@@ -209,6 +240,8 @@
 	animalsShelter = true
 	#Villagers go indoors in a storm (weather/StormShelter)
 	villagersShelter = true
+	#Client, master switch: off hides ALL of the weather's looks and leaves the weather itself running. No fog, dust or whiteout closing in, no storms, dust walls or fog banks on the horizon, no gloom under cloud, no shader-pack storms or clouds of ours, no wind slant or drift, no hail, no drought or wet-spell tints; the sky is vanilla's, with vanilla's rain where it rains. Rain, wind, hail damage, sandstorms and the rest still happen. The switches below are for picking parts when this is on (weather/WeatherConfig#visuals)
+	visuals = true
 	#Client: fog, dust and whiteouts close in your view (weather/client/FogClient; mobs' sight is mobsLoseSight)
 	fogVisuals = true
 	#Client: the sound of the wind (weather/client/WindSound)
@@ -217,6 +250,55 @@
 	# Default: 32
 	# Range: 5 ~ 48
 	rainRadius = 32
+	#Client, performance: whether rain or snow falls over a block is worked out once in this many ticks
+	#and remembered (weather/client/RainGrid), each block on its own beat so the work is spread out, instead of
+	#every frame. 10 is half a second: the weather moves too slowly for it to show. 0 works it out every time
+	# Default: 10
+	# Range: 0 ~ 100
+	rainGridTicks = 10
+	#Client, performance: falling rain and snow are drawn a column a block out to this far, blocks; past
+	#it, one column in four, twice as wide (mixin/WeatherEffectRendererMixin). Set it to rainRadius or more for no thinning
+	# Default: 16
+	# Range: 4 ~ 48
+	rainLodNear = 16
+	#Client, performance: and past this far, one column in sixteen, four times as wide
+	# Default: 24
+	# Range: 4 ~ 48
+	rainLodFar = 24
+	#Client, performance: the storms on the horizon are re-traced once a second; at most this many
+	#milliseconds of it in one tick, the rest in the ticks after, so it doesn't stutter (weather/client/StormVisuals).
+	#0 does it all in one tick
+	# Default: 2.0
+	# Range: 0.0 ~ 50.0
+	stormTraceBudgetMs = 2.0
+	#Client, performance: storm clouds, rain shafts and dust or fog banks out of view aren't drawn
+	stormCulling = true
+	#Client, performance: storms on the horizon aren't drawn or traced where no sky can be seen: below
+	#the top of stratum 1 (the Pseudo-Surface and the Hothouse too, whose daylight is under rock), and above it
+	#wherever your block gets no sky light (a cave, a sealed room). A cave mouth or a window lets the sky light in
+	stormsHideUnderground = true
+	#Client: the storms on the horizon fade in and out over this many seconds when they come into or go
+	#out of sight as a whole (going underground or coming up, joining a world, horizonVisuals switched), rather
+	#than popping. 0 pops them
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	stormFadeSeconds = 2.0
+	#Performance, both sides: the weather over a block (which systems, how much rain, dust, fog) is
+	#remembered this many ticks, each block on its own beat, instead of worked out again every tick: every
+	#entity's rain check, snow and ice settling, the falling rain and its sound ask the same blocks over and over.
+	#20 is a second; the weather moves too slowly for that to show. 1 works it out every tick (weather/Weather#sample)
+	# Default: 20
+	# Range: 1 ~ 200
+	sampleMemoTicks = 20
+	#Client, performance: a drought's browning and a wet spell's deepening of grass and leaves are looked
+	#up once per 16-block grid corner and blended between them, instead of once per block while chunks are built
+	#(weather/client/SpellTints). The colours stay as smooth; chunks build faster
+	spellTintGrid = true
+	#Client, performance: how far off the storm clouds keep their finest cells. 1 is 400 blocks (then
+	#twice as coarse to 900, four times to 1500, eight past it); 0.5 halves those distances (cheaper), 2 doubles them
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	stormCellDetail = 1.0
 	#Client: rain you're not under is heard from up to 96 blocks off, from its side (weather/client/RainSound)
 	distantRainSound = true
 	#Client: rain and snow slant and leaves and smoke drift in the wind

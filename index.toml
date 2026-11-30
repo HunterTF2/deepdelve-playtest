@@ -1,12 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/.deepdelve-abilities.toml.defaults"
-hash = "1e60bbabda572d7bdd93f826688b14c1c292b2f4d7f1fcef759cff5565c5105c"
-
-[[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "f2cce6fcad40cf84a932a90fa63e7d0af337b697d1d00bfe8facc0a370bb1cc6"
+hash = "2057c7cf279ee55b42ce041d165d79d8fa237e1b1c89a09dd0843285906b8d30"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -59,12 +55,8 @@ hash = "346c8fd218a2b0b66574fd2ef8108f19712059b67e29f955290d11361b206907"
 preserve = true
 
 [[files]]
-file = "config/deepdelve-abilities.toml"
-hash = "40a373135db8bf7c7b6dcdd71e55a54ef049072540e6178de5892a53e2825aaa"
-
-[[files]]
 file = "config/deepdelve-common.toml"
-hash = "d9ddb5f5fa7e044e0d01ad6d77d28bbfb3f7ca962ee4a468afd70f708138e679"
+hash = "17459c2592120220bb9933d2f463ebb2c0b07b4910500b2691f41fe0991c0696"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
@@ -228,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "28ec478f24a78f161acd5651881edbf4649e97b7f29f8133eeda428b8d667a47"
+hash = "9240e76fd354c409b83e3a6ae9d36923da98dae9a840d4fa73b5151de075cffc"
 metafile = true
 
 [[files]]
@@ -249,6 +241,11 @@ metafile = true
 [[files]]
 file = "mods/ferritecore-9-0-0-neoforge.pw.toml"
 hash = "ecd9e70faca5584f8cb488905c333f9eeef03193674f03692a7bb32f1283fcdc"
+metafile = true
+
+[[files]]
+file = "mods/fp-pal-1-1-1-neoforge-26-2.pw.toml"
+hash = "7764d51300b40886c588f4501c43556d245c68702b584da6ad2483f20e6ecb17"
 metafile = true
 
 [[files]]
@@ -354,6 +351,11 @@ metafile = true
 [[files]]
 file = "mods/mousetweaks-neoforge-mc26-2-2-31.pw.toml"
 hash = "b8cce3c754ae0e1f100d2844e9bb53fba5667686cceba36b2d5aced3d5f87848"
+metafile = true
+
+[[files]]
+file = "mods/playeranimationlibmerged-1-2-10-mc-26-2.pw.toml"
+hash = "2d9d81a3a5c566c0722892ba20f67c3a06719132ac8b7693a3a7f6b328ff1498"
 metafile = true
 
 [[files]]
