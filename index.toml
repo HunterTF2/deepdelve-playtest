@@ -64,7 +64,7 @@ hash = "40a373135db8bf7c7b6dcdd71e55a54ef049072540e6178de5892a53e2825aaa"
 
 [[files]]
 file = "config/deepdelve-common.toml"
-hash = "bc6110c9138ec0e6fe854e85527158b25867de229adc4947481749eb63b96c31"
+hash = "4c3441f6e2d39a1b8b16e05bfaadd6a46e941967ee5b61eae116b5c5e99e777c"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
@@ -228,7 +228,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "b76b86fc0e1c148f0cb8e0836be0a2f3dad2045c0dbb2a638d6be134b31b603f"
+hash = "066b1f500e58b744ab33f8c6f5a19d264f650706a87de30870da03dbef337cf6"
 metafile = true
 
 [[files]]

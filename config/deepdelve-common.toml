@@ -432,3 +432,13 @@
 	screenCues = true
 	#Vanilla's potion swirls as well (off: each effect has its own look instead)
 	vanillaSwirls = false
+
+#Playtest helpers: stand-ins for mods with no build for this Minecraft yet. Off by default
+[playtest]
+	#No "moved too quickly" checks: players, elytra and anything ridden and steered (horses,
+	#boats, pumice rafts...) aren't pulled back for moving fast, as the Too Fast mod did. On the server.
+	#(Vanilla's player_movement_check and elytra_movement_check gamerules cover the first two only)
+	noMovementChecks = true
+	#Hit a mob through grass, flowers, crops and other plants you can walk through, as the
+	#SwingThrough mod did: a left-click on the plant hits a mob in reach behind it. On each client
+	swingThroughPlants = true
