@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Mon Nov 30 18:21:59 EST 2026
+#Mon Nov 30 22:11:46 EST 2026
 combat.aimGrace=20.0
 combat.blastHeat=true
 combat.debugDamageComponents=false
