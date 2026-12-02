@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "bc455a0a90f7d693b16a049370d5a5bc4ddb56cfd15eb7d0677908f6e42527cd"
+hash = "c6367839aaad6c3698256d314c574ad424b4b7faa20a7a67239d6e4b8a4eb862"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -220,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "2551688f590f98781069ef4575dea6baf2bba1682c92079b2373192adcac251b"
+hash = "f307875915ea7513520246648201a77b825f28137088ef67985e15db3bf0b104"
 metafile = true
 
 [[files]]
