@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/.deepdelve-abilities.toml.defaults"
-hash = "3ccc19a8c7bbaa32ca9ed6c92f78a55cc0dfad6cf45a90836827cb5a1d2aa94f"
-
-[[files]]
 file = "config/.deepdelve-common.toml.defaults"
 hash = "f17b7b34916d9b93f8a7784a3098fe974b48f142a305da275bda14106e97fc59"
 
@@ -57,10 +53,6 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 file = "config/cwb.json"
 hash = "346c8fd218a2b0b66574fd2ef8108f19712059b67e29f955290d11361b206907"
 preserve = true
-
-[[files]]
-file = "config/deepdelve-abilities.toml"
-hash = "9b82465c59b10609113c9a54b68e0b85d348037c752a944af254fac751b4df0e"
 
 [[files]]
 file = "config/deepdelve-common.toml"
@@ -228,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "7f50903b357a38812318687562e5b5cd073c72f4e43339474ed025533a3a1809"
+hash = "c6a75b0077958a53a0a7dc4106d9db07750a03ebb62688d55e9329cbbc186be1"
 metafile = true
 
 [[files]]
