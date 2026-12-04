@@ -410,6 +410,9 @@
 #Client: where each HUD element sits (client/HudLayout; docs/HUD.md). Each can be hidden, or moved by
 #xOffset and yOffset GUI pixels from where it usually sits (positive x is right, positive y is down)
 [hudLayout]
+	#Client: holding food or drink, a pulsing ghost on the health, food and water bars shows what
+	#eating it would do (client/FoodPreview; docs/HUD.md). Off: no ghost
+	eatPreview = true
 
 	#The health bar
 	[hudLayout.healthBar]
@@ -512,6 +515,15 @@
 	# Default: 4
 	# Range: 1 ~ 12
 	perRow = 4
+	#When a harmful effect lands on you, its name ("Bleeding II") pops in beside its icon for a
+	#moment: ALWAYS; LEARNING, only the first few times you get each effect (popInTimes); or OFF
+	#Allowed Values: ALWAYS, LEARNING, OFF
+	popIn = "LEARNING"
+	#With popIn LEARNING: how many times each effect's name pops in before it stops
+	#(counted on this computer, in deepdelve/effects_seen.properties in the game folder)
+	# Default: 3
+	# Range: 1 ~ 100
+	popInTimes = 3
 
 #Client: the harmful effects on the things around you (client/SuiteMarkers; docs/Effect Suite.md)
 [effectDisplay]
@@ -539,3 +551,11 @@
 	#Hit a mob through grass, flowers, crops and other plants you can walk through, as the
 	#SwingThrough mod did: a left-click on the plant hits a mob in reach behind it. On each client
 	swingThroughPlants = true
+
+#Client: the aim reticle (combat/client/AimReticle). While you hold a gun, a bow, a crossbow,
+#an atlatl, a javelin, a sling or something to throw, the crosshair splits into four ticks as far
+#apart as the shot may stray: wide while moving or in the air, closing as you draw, tightest standing or
+#sneaking. Its look is textures/gui/hud/aim_reticle.png
+[aimReticle]
+	#Show it (off: vanilla's crosshair)
+	enabled = true

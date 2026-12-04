@@ -1,5 +1,6 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Wed Dec 02 02:07:07 EST 2026
+#Thu Dec 03 23:51:26 EST 2026
+aimReticle.enabled=true
 combat.aimGrace=20.0
 combat.blastHeat=true
 combat.debugDamageComponents=false
@@ -24,6 +25,7 @@ hudLayout.airBar.yOffset=0
 hudLayout.armorBar.shown=true
 hudLayout.armorBar.xOffset=0
 hudLayout.armorBar.yOffset=0
+hudLayout.eatPreview=true
 hudLayout.foodBar.shown=true
 hudLayout.foodBar.xOffset=0
 hudLayout.foodBar.yOffset=0
@@ -83,6 +85,8 @@ sleep.eyesShutForReplay=false
 sleep.morningHoldSeconds=1.0
 statusStrip.enabled=true
 statusStrip.perRow=4
+statusStrip.popIn=LEARNING
+statusStrip.popInTimes=3
 traitHud.anchor=HOTBAR_LEFT
 traitHud.enabled=true
 traitHud.xOffset=0

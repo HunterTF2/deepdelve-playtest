@@ -1,8 +1,12 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/.deepdelve-abilities.toml.defaults"
+hash = "3ccc19a8c7bbaa32ca9ed6c92f78a55cc0dfad6cf45a90836827cb5a1d2aa94f"
+
+[[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "938073c9e89ab672c71213b358a2f094fe609e412a3d00cc5e8e1c3d5f4d1227"
+hash = "f17b7b34916d9b93f8a7784a3098fe974b48f142a305da275bda14106e97fc59"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -55,8 +59,12 @@ hash = "346c8fd218a2b0b66574fd2ef8108f19712059b67e29f955290d11361b206907"
 preserve = true
 
 [[files]]
+file = "config/deepdelve-abilities.toml"
+hash = "9b82465c59b10609113c9a54b68e0b85d348037c752a944af254fac751b4df0e"
+
+[[files]]
 file = "config/deepdelve-common.toml"
-hash = "9cd334f22a84b446c90348df3def1fa42c3f98ba6c9e3c33371d9b4f8b4220ca"
+hash = "3ae82809fb70abea4dc91d8581c6e6334f9ed530994f97bb91c704f9ff4ec4f5"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
@@ -220,7 +228,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "b6eeb12d78b628839615aa2b59f7410e45e0185e954f0860ec09d164831cb0a1"
+hash = "7f50903b357a38812318687562e5b5cd073c72f4e43339474ed025533a3a1809"
 metafile = true
 
 [[files]]
@@ -389,6 +397,11 @@ hash = "7d8879b881c258af78e6251d7458315fd3ff8e4eb94826ba22a94d6e420dfb8f"
 metafile = true
 
 [[files]]
+file = "resourcepacks/spbr-22-6.pw.toml"
+hash = "2a72d22d5cd156be72de50c3cc4692e5cd07ed024e6421a6acd1a1e4797eca6f"
+metafile = true
+
+[[files]]
 file = "servers.dat"
 hash = "2d6f605c38eb2d541edf8924887a190c45c45430f3ab4d2d0772ef7eafedc4db"
 
@@ -403,6 +416,11 @@ hash = "1a65011f4ed38da603972da6dc4eebc275f69b4c83bdedee99b9a2ba0376702a"
 preserve = true
 
 [[files]]
+file = "shaderpacks/alpha-piscium-v1-10-0.pw.toml"
+hash = "6fcfe06a92f84858c2c206b6722dd58f7aed4478b4f0b6a2e8e71d78e8f34f26"
+metafile = true
+
+[[files]]
 file = "shaderpacks/complementaryreimagined-r5-10.pw.toml"
 hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
 metafile = true
@@ -410,4 +428,14 @@ metafile = true
 [[files]]
 file = "shaderpacks/complementaryunbound-r5-10.pw.toml"
 hash = "9ceebab8640099bd51b9ad88bbf2d3938772ba03a836c6f6e116ba33924541e7"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultrafast-9-6b.pw.toml"
+hash = "dd2b23fc7c9523117c44e01d6b4ad918bb9a2d63e32d886e39bfc480dad84956"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-v1-4.pw.toml"
+hash = "1e4109987a9d4b0bab4302601e08b365b0e3d5b3a39b14b7134f8655c29a6bcc"
 metafile = true
