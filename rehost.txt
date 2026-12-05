@@ -5,3 +5,5 @@ configured-neoforge-26.2-2.7.5-patched.jar
 create-adapted-26.2-1.31-public-external-assets.jar
 # Latent Enchantments: a friend's mod, re-hosted with his permission, whatever version is in the instance.
 latent_enchantments-*.jar
+# DeepDelve Photon, our fork of Photon (b720): its licence allows sharing it as part of a modpack, not on Modrinth or CurseForge.
+DeepDelve-Photon.zip

@@ -1,7 +1,8 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Thu Dec 03 23:51:26 EST 2026
+#Fri Dec 04 18:14:42 EST 2026
 aimReticle.enabled=true
 combat.aimGrace=20.0
+combat.armorAbilityToggle=false
 combat.blastHeat=true
 combat.debugDamageComponents=false
 compat.createBeltSpeedLimits=true

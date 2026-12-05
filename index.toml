@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "f17b7b34916d9b93f8a7784a3098fe974b48f142a305da275bda14106e97fc59"
+hash = "b999fb2411849ce75303a039ba83e2e48603181cd4fd786af2fd849c97ba7157"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -56,7 +56,7 @@ preserve = true
 
 [[files]]
 file = "config/deepdelve-common.toml"
-hash = "3ae82809fb70abea4dc91d8581c6e6334f9ed530994f97bb91c704f9ff4ec4f5"
+hash = "664a694d0e5c62b37f621df13378a79a717aff60fadc669c5145df70fdb01ba1"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
@@ -220,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "c6a75b0077958a53a0a7dc4106d9db07750a03ebb62688d55e9329cbbc186be1"
+hash = "7744275735979c0b23d21d343fa8a2808261c0149b2987cb95d563e73f14c6de"
 metafile = true
 
 [[files]]
@@ -241,6 +241,11 @@ metafile = true
 [[files]]
 file = "mods/ferritecore-9-0-0-neoforge.pw.toml"
 hash = "ecd9e70faca5584f8cb488905c333f9eeef03193674f03692a7bb32f1283fcdc"
+metafile = true
+
+[[files]]
+file = "mods/fp-pal-1-1-1-neoforge-26-2.pw.toml"
+hash = "7764d51300b40886c588f4501c43556d245c68702b584da6ad2483f20e6ecb17"
 metafile = true
 
 [[files]]
@@ -420,6 +425,11 @@ metafile = true
 [[files]]
 file = "shaderpacks/complementaryunbound-r5-10.pw.toml"
 hash = "9ceebab8640099bd51b9ad88bbf2d3938772ba03a836c6f6e116ba33924541e7"
+metafile = true
+
+[[files]]
+file = "shaderpacks/deepdelve-photon.pw.toml"
+hash = "78799a96b18d67f134b2a6d8af74dc75aff2e1f63bb3f86023629e90eed0a4f1"
 metafile = true
 
 [[files]]
