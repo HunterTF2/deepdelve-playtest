@@ -1,6 +1,6 @@
 name = "First Person PAL Expansion"
 filename = "fp_pal-1.1.1-neoforge+26.2.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/8DRXKsVh/versions/5hLP1HZD/fp_pal-1.1.1-neoforge%2B26.2.jar"

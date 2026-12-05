@@ -19,3 +19,5 @@ project:zV5r3pPn  # 3D Skin Layers
 project:AANobbMI  # Sodium
 project:1eAoo2KR  # YetAnotherConfigLib (YACL)
 project:w7ThoJFB  # Zoomify (Zoom)
+file:fp_pal-*.jar  # First Person PAL Expansion: first-person arms, client-side only
+file:PlayerAnimationLib*.jar  # Player Animation Library: only fp_pal uses it here

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "b999fb2411849ce75303a039ba83e2e48603181cd4fd786af2fd849c97ba7157"
+hash = "bc42f000e6d2a7ca126aa631735cfefd0efe902a294382e57e7a20cf6cecaff5"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -220,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "7744275735979c0b23d21d343fa8a2808261c0149b2987cb95d563e73f14c6de"
+hash = "614327bc9ba651880c69c1d83c5d1cd726ccf924157de12ad0785331de69c828"
 metafile = true
 
 [[files]]
@@ -245,7 +245,7 @@ metafile = true
 
 [[files]]
 file = "mods/fp-pal-1-1-1-neoforge-26-2.pw.toml"
-hash = "7764d51300b40886c588f4501c43556d245c68702b584da6ad2483f20e6ecb17"
+hash = "ba2adf60181b3981f7209a8818c5e34698c2bfa9d8d79270671a72be5ddad2bc"
 metafile = true
 
 [[files]]
@@ -354,8 +354,8 @@ hash = "b8cce3c754ae0e1f100d2844e9bb53fba5667686cceba36b2d5aced3d5f87848"
 metafile = true
 
 [[files]]
-file = "mods/playeranimationlibmerged-1-2-10-mc-26-2.pw.toml"
-hash = "2d9d81a3a5c566c0722892ba20f67c3a06719132ac8b7693a3a7f6b328ff1498"
+file = "mods/playeranimationlibmerged-1-2-8-mc-26-2.pw.toml"
+hash = "cd4a6bfb64f8ecf7eb16163a4e3095b50edc22603e3426ed29c28243b6c1deb1"
 metafile = true
 
 [[files]]
