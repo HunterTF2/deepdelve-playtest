@@ -212,7 +212,7 @@
 #Weather (docs/Weather.md): switches for its parts, all on by default
 [weather]
 	#Client: storms, dust walls and fog banks drawn on the horizon (weather/client/StormVisuals)
-	horizonVisuals = false
+	horizonVisuals = true
 	#Severe winds push exposed players and mobs (weather/WindEffects)
 	windPush = true
 	#Strong winds make arrows, thrown things and dropped items drift (weather/WindEffects)
@@ -302,6 +302,10 @@
 	# Default: 1.0
 	# Range: 0.25 ~ 4.0
 	stormCellDetail = 1.0
+	#Client, performance: the storm clouds' cells are built into a buffer on the graphics card once a
+	#second and only drawn each frame (weather/client/StormCellsGpu), not rebuilt every frame. Off: the old
+	#way, every frame on the CPU (if the new way ever draws wrong)
+	stormGpuCells = true
 	#Client: rain you're not under is heard from up to 96 blocks off, from its side (weather/client/RainSound)
 	distantRainSound = true
 	#Client: rain and snow slant and leaves and smoke drift in the wind
@@ -316,10 +320,6 @@
 	humidityEffects = true
 	#Client: with Iris, patch Complementary-family shader packs (Reimagined, Unbound, Euphoria Patches) as they load so they show our weather and moon: eclipses, the moon's light and colour, wind on plants, our fog, drought, clouds (compat/iris/PackPatches; reload the pack after changing)
 	shaderPackPatches = true
-	#Client, performance: the storm clouds' cells are built into a buffer on the graphics card once a
-	#second and only drawn each frame (weather/client/StormCellsGpu), not rebuilt every frame. Off: the old
-	#way, every frame on the CPU (if the new way ever draws wrong)
-	stormGpuCells = true
 
 	#Client, shader packs: how storms are built into a patched pack's clouds (compat/iris/ShaderStorms, PackPatches). Read live, so they can be tuned without a restart
 	[weather.shaderStorms]

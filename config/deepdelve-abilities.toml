@@ -1,0 +1,608 @@
+#Sword parry (combat/WeaponAbilities)
+[parry]
+	#Ticks the raised blade turns a blow aside for
+	# Default: 6
+	# Range: 1 ~ 40
+	window = 6
+	#Ticks before the next parry
+	# Default: 100
+	# Range: 0 ~ 1200
+	cooldown = 100
+	#Ticks after a parry in which the next hit ripostes
+	# Default: 20
+	# Range: 0 ~ 200
+	riposteWindow = 20
+	#The riposte, as a multiple of the hit
+	# Default: 2.0
+	# Range: 1.0 ~ 10.0
+	riposteDamage = 2.0
+	#Ticks a parry that caught nothing leaves you open for
+	# Default: 10
+	# Range: 0 ~ 200
+	exposedWindow = 10
+	#Hits taken while open, as a multiple
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	exposedDamage = 1.5
+	#How far a parried attacker is pushed back
+	# Default: 0.4000000059604645
+	# Range: 0.0 ~ 5.0
+	pushBack = 0.4000000059604645
+	#Exhaustion per parry
+	# Default: 0.10000000149011612
+	# Range: 0.0 ~ 20.0
+	hunger = 0.10000000149011612
+	#Durability lost when a parry catches a blow
+	# Default: 1
+	# Range: 0 ~ 100
+	wear = 1
+
+#Knife backstab (combat/WeaponAbilities)
+[backstab]
+	#The target must be within this many blocks
+	# Default: 1.5
+	# Range: 0.5 ~ 10.0
+	pointBlank = 1.5
+	#As a multiple of the hit
+	# Default: 3.0
+	# Range: 1.0 ~ 20.0
+	damage = 3.0
+	#When the target had not noticed you
+	# Default: 4.0
+	# Range: 1.0 ~ 20.0
+	unawareDamage = 4.0
+	#Against a player, in all (the from-behind bonus included; armour counts)
+	# Default: 2.0
+	# Range: 1.0 ~ 20.0
+	playerDamage = 2.0
+	#Ticks before the next backstab
+	# Default: 60
+	# Range: 0 ~ 1200
+	cooldown = 60
+	#Exhaustion per backstab
+	# Default: 0.20000000298023224
+	# Range: 0.0 ~ 20.0
+	hunger = 0.20000000298023224
+	#Durability lost per backstab
+	# Default: 2
+	# Range: 0 ~ 100
+	wear = 2
+
+#Hammer slam (combat/WeaponAbilities)
+[slam]
+	#Ticks to charge before it can be let go
+	# Default: 10
+	# Range: 1 ~ 200
+	charge = 10
+	#Blocks round you it reaches
+	# Default: 3.0
+	# Range: 0.5 ~ 16.0
+	radius = 3.0
+	#As a share of the hammer's damage
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	damageShare = 0.5
+	#How far it throws them
+	# Default: 0.6000000238418579
+	# Range: 0.0 ~ 5.0
+	knockback = 0.6000000238418579
+	#Stacks of Dented it adds
+	# Default: 2
+	# Range: 0 ~ 10
+	dents = 2
+	#Ticks before the next slam
+	# Default: 300
+	# Range: 0 ~ 1200
+	cooldown = 300
+	#Exhaustion per slam
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	hunger = 1.0
+	#Durability lost per slam
+	# Default: 4
+	# Range: 0 ~ 100
+	wear = 4
+
+#Flanged mace falling slam (combat/HeavyWeapons)
+[fallingSlam]
+	#Blocks you must have fallen before you can dive
+	# Default: 5.0
+	# Range: 0.0 ~ 64.0
+	minFall = 5.0
+	#The share of the fall damage you take
+	# Default: 0.75
+	# Range: 0.0 ~ 2.0
+	fallDamageTaken = 0.75
+	#Blocks round where you land it reaches
+	# Default: 3.0
+	# Range: 0.5 ~ 16.0
+	radius = 3.0
+	#The damage grows by a tenth per block fallen, up to this multiple
+	# Default: 3.0
+	# Range: 1.0 ~ 20.0
+	maxScale = 3.0
+	#Ticks of Slowness II on everything struck
+	# Default: 200
+	# Range: 0 ~ 1200
+	slownessTicks = 200
+	#Ticks of Stunned on everything struck
+	# Default: 40
+	# Range: 0 ~ 1200
+	stunTicks = 40
+	#How far it throws them
+	# Default: 0.699999988079071
+	# Range: 0.0 ~ 5.0
+	knockback = 0.699999988079071
+	#Ticks before the next dive
+	# Default: 300
+	# Range: 0 ~ 1200
+	cooldown = 300
+	#Exhaustion per slam
+	# Default: 1.5
+	# Range: 0.0 ~ 20.0
+	hunger = 1.5
+	#Durability lost per slam
+	# Default: 3
+	# Range: 0 ~ 100
+	wear = 3
+
+#A chestplate's pauldrons (combat/Pauldrons)
+[pauldrons]
+	#How much of the from-behind bonus a fully blunt hit loses on a shoulder in plate (0 none, 1 all of it)
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	behindBluntSoften = 0.5
+
+#A helmet's visor (combat/Visors)
+[visor]
+	#How much less damage a projectile hit to the head from the front does to a wearer with a visor (0 none, 1 all of it)
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	frontHeadProjectileSoften = 0.3
+
+#War pick brutalize (combat/HeavyWeapons)
+[brutalize]
+	#Ticks to charge before it can be let go
+	# Default: 15
+	# Range: 1 ~ 200
+	charge = 15
+	#How far the target is hurled
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	knockback = 2.0
+	#Ticks of Confused on the target
+	# Default: 60
+	# Range: 0 ~ 1200
+	confuseTicks = 60
+	#What whatever it is hurled into takes, as a share of the true damage
+	# Default: 0.5
+	# Range: 0.0 ~ 5.0
+	chainShare = 0.5
+	#Ticks before the next
+	# Default: 200
+	# Range: 0 ~ 1200
+	cooldown = 200
+	#Ticks before the next after a swing at nothing
+	# Default: 20
+	# Range: 0 ~ 1200
+	missCooldown = 20
+	#Exhaustion per strike
+	# Default: 0.800000011920929
+	# Range: 0.0 ~ 20.0
+	hunger = 0.800000011920929
+	#Durability lost per strike
+	# Default: 2
+	# Range: 0 ~ 100
+	wear = 2
+
+#Halberd pull (combat/HeavyWeapons)
+[pull]
+	#The target must be within this many blocks of your full reach
+	# Default: 1.25
+	# Range: 0.0 ~ 10.0
+	fromTip = 1.25
+	#How far it is yanked toward you
+	# Default: 0.75
+	# Range: 0.0 ~ 5.0
+	step = 0.75
+	#Ticks of Stunned on the target
+	# Default: 60
+	# Range: 0 ~ 1200
+	stunTicks = 60
+	#Stacks of Dented it adds
+	# Default: 3
+	# Range: 0 ~ 10
+	dents = 3
+	#Ticks before the next pull
+	# Default: 200
+	# Range: 0 ~ 1200
+	cooldown = 200
+	#Exhaustion per pull
+	# Default: 0.6000000238418579
+	# Range: 0.0 ~ 20.0
+	hunger = 0.6000000238418579
+	#Durability lost per pull
+	# Default: 2
+	# Range: 0 ~ 100
+	wear = 2
+
+#Rapier lunge (combat/HeavyWeapons)
+[lunge]
+	#How hard the dash pushes you forward
+	# Default: 1.149999976158142
+	# Range: 0.0 ~ 5.0
+	dash = 1.149999976158142
+	#Ticks after the dash in which the first thing in reach is thrust at
+	# Default: 8
+	# Range: 1 ~ 200
+	window = 8
+	#The thrust, as a multiple of the hit
+	# Default: 1.5
+	# Range: 0.0 ~ 20.0
+	damage = 1.5
+	#Ticks before the next lunge
+	# Default: 100
+	# Range: 0 ~ 1200
+	cooldown = 100
+	#Exhaustion per lunge
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	hunger = 1.0
+	#Durability lost when the thrust lands
+	# Default: 1
+	# Range: 0 ~ 100
+	wear = 1
+
+#Axe decapitating strike (combat/HeavyWeapons)
+[decapitatingStrike]
+	#Ticks to charge before it can be let go
+	# Default: 10
+	# Range: 1 ~ 200
+	charge = 10
+	#As a multiple of the hit
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	damage = 2.0
+	#Ticks of Bleeding III
+	# Default: 100
+	# Range: 0 ~ 12000
+	bleedTicks = 100
+	#Chance a kill drops the head
+	# Default: 0.10000000149011612
+	# Range: 0.0 ~ 1.0
+	headChance = 0.10000000149011612
+	#Ticks before the next
+	# Default: 400
+	# Range: 0 ~ 1200
+	cooldown = 400
+	#Ticks before the next after a swing at nothing
+	# Default: 20
+	# Range: 0 ~ 1200
+	missCooldown = 20
+	#Exhaustion per strike
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	hunger = 1.0
+	#Durability lost per strike
+	# Default: 4
+	# Range: 0 ~ 100
+	wear = 4
+
+#Greatsword wide sweep (combat/HeavyWeapons)
+[wideSweep]
+	#Ticks to charge before it can be let go
+	# Default: 15
+	# Range: 1 ~ 200
+	charge = 15
+	#How far round each side it cuts
+	# Default: 90.0
+	# Range: 10.0 ~ 180.0
+	degrees = 90.0
+	#How far it throws them
+	# Default: 0.5
+	# Range: 0.0 ~ 5.0
+	knockback = 0.5
+	#Ticks before the next
+	# Default: 200
+	# Range: 0 ~ 1200
+	cooldown = 200
+	#Exhaustion per sweep
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	hunger = 1.0
+	#Durability lost: one per thing struck, up to this
+	# Default: 5
+	# Range: 1 ~ 100
+	maxWear = 5
+
+#Shield bash (combat/ShieldBash): attack with a shield raised in the off hand. Heft is the face's weight
+#on the shield's scale (iron 0.0225, osmium 0.1125)
+[shieldBash]
+	#Blocks it reaches
+	# Default: 3.0
+	# Range: 0.5 ~ 8.0
+	reach = 3.0
+	#Degrees of the arc ahead it strikes in
+	# Default: 60.0
+	# Range: 5.0 ~ 180.0
+	arc = 60.0
+	#The most it strikes
+	# Default: 3
+	# Range: 1 ~ 16
+	targets = 3
+	#Damage before heft
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	damage = 2.0
+	#Damage per square root of heft
+	# Default: 20.0
+	# Range: 0.0 ~ 200.0
+	heftDamage = 20.0
+	#Damage a boss adds
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	bossDamage = 1.0
+	#Push before heft
+	# Default: 0.5
+	# Range: 0.0 ~ 5.0
+	push = 0.5
+	#Push per square root of heft
+	# Default: 3.0
+	# Range: 0.0 ~ 20.0
+	heftPush = 3.0
+	#Ticks of Staggered on each one struck
+	# Default: 20
+	# Range: 0 ~ 1200
+	staggerTicks = 20
+	#Ticks before the next bash, before heft (Hunter, 2026-11-26: 5 s)
+	# Default: 100
+	# Range: 0 ~ 1200
+	cooldown = 100
+	#Ticks more per unit of heft
+	# Default: 120
+	# Range: 0 ~ 12000
+	heftCooldown = 120
+	#Exhaustion per bash
+	# Default: 0.3
+	# Range: 0.0 ~ 20.0
+	hunger = 0.3
+	#Durability lost per bash
+	# Default: 1
+	# Range: 0 ~ 100
+	wear = 1
+
+#Buckler charge (combat/ShieldBash): attack with a buckler raised in the off hand
+[shieldCharge]
+	#How hard the dash pushes you forward (the rapier's lunge is 1.15)
+	# Default: 1.8
+	# Range: 0.0 ~ 5.0
+	dash = 1.8
+	#Ticks after the dash in which the first thing met is struck
+	# Default: 8
+	# Range: 1 ~ 200
+	window = 8
+	#Its damage, as a share of a bash's with the same shield
+	# Default: 0.6
+	# Range: 0.0 ~ 10.0
+	damageShare = 0.6
+	#Push, added to the bash's
+	# Default: 0.6
+	# Range: 0.0 ~ 5.0
+	push = 0.6
+	#Ticks of Staggered on the one struck
+	# Default: 20
+	# Range: 0 ~ 1200
+	staggerTicks = 20
+	#Ticks before the next charge (Hunter, 2026-11-26: 15 s, a strong move)
+	# Default: 300
+	# Range: 0 ~ 1200
+	cooldown = 300
+	#Exhaustion per charge
+	# Default: 0.6
+	# Range: 0.0 ~ 20.0
+	hunger = 0.6
+	#Durability lost per charge
+	# Default: 1
+	# Range: 0 ~ 100
+	wear = 1
+
+#Pickaxe and prospector's pick shove (combat/ToolAbilities): hold and let go to push hostiles in front away
+[shove]
+	#Ticks to charge before it can be let go
+	# Default: 10
+	# Range: 1 ~ 200
+	charge = 10
+	#Blocks it reaches
+	# Default: 3.0
+	# Range: 0.5 ~ 8.0
+	range = 3.0
+	#Degrees each side of where you look it reaches
+	# Default: 60.0
+	# Range: 5.0 ~ 180.0
+	arc = 60.0
+	#How far it pushes them
+	# Default: 0.8
+	# Range: 0.0 ~ 5.0
+	knockback = 0.8
+	#Ticks of Staggered I
+	# Default: 30
+	# Range: 0 ~ 1200
+	staggerTicks = 30
+	#Ticks of Slowness I
+	# Default: 60
+	# Range: 0 ~ 1200
+	slowTicks = 60
+	#Ticks before the next
+	# Default: 300
+	# Range: 0 ~ 12000
+	cooldown = 300
+	#Exhaustion per shove
+	# Default: 0.1
+	# Range: 0.0 ~ 20.0
+	hunger = 0.1
+	#Durability lost per shove
+	# Default: 2
+	# Range: 0 ~ 100
+	wear = 2
+
+#Shovel fling (combat/ToolAbilities): hold and let go to throw what you're looking at up and away. It
+#takes no blow, but slams: striking a wall, a ceiling or the ground hurts it
+[fling]
+	#Ticks to charge before it can be let go
+	# Default: 10
+	# Range: 1 ~ 200
+	charge = 10
+	#How far it throws it back
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	knockback = 1.0
+	#How high it throws it
+	# Default: 0.7
+	# Range: 0.0 ~ 5.0
+	knockup = 0.7
+	#The slam's damage, as a multiple of the shovel's attack damage
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	slamDamage = 1.0
+	#Ticks in which striking something slams
+	# Default: 60
+	# Range: 1 ~ 400
+	slamWindow = 60
+	#Ticks of Stunned when it lands
+	# Default: 60
+	# Range: 0 ~ 1200
+	stunTicks = 60
+	#Ticks before the next
+	# Default: 300
+	# Range: 0 ~ 12000
+	cooldown = 300
+	#Ticks before the next after a fling at nothing
+	# Default: 20
+	# Range: 0 ~ 1200
+	missCooldown = 20
+	#Exhaustion per fling
+	# Default: 0.1
+	# Range: 0.0 ~ 20.0
+	hunger = 0.1
+	#Durability lost per fling
+	# Default: 2
+	# Range: 0 ~ 100
+	wear = 2
+
+#Hoe grapple (combat/ToolAbilities): right-click a thing to hook it to you, or a block to pull
+#yourself to it, within your reach
+[grapple]
+	#How hard a creature is pulled to you
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	pull = 1.0
+	#How hard a dropped item is pulled to you
+	# Default: 0.6
+	# Range: 0.0 ~ 5.0
+	itemPull = 0.6
+	#How hard you are pulled to a block
+	# Default: 1.3
+	# Range: 0.0 ~ 5.0
+	launch = 1.3
+	#How much of that lifts you, so you clear the ground
+	# Default: 0.3
+	# Range: 0.0 ~ 2.0
+	lift = 0.3
+	#Ticks of Weakness I, Brittle I and Staggered I on a hostile
+	# Default: 60
+	# Range: 0 ~ 1200
+	effectTicks = 60
+	#Ticks before the next
+	# Default: 600
+	# Range: 0 ~ 12000
+	cooldown = 600
+	#Exhaustion per grapple
+	# Default: 0.4
+	# Range: 0.0 ~ 20.0
+	hunger = 0.4
+	#Durability lost per grapple
+	# Default: 2
+	# Range: 0 ~ 100
+	wear = 2
+
+#Bow charged shot (combat/RangedAbilities, b609): at full draw, hold Attack to draw it further; full, let
+#go of either button to loose it
+[chargedShot]
+	#Ticks of over-draw past a full draw (a bow's draw speed scales it as it does the draw)
+	# Default: 20
+	# Range: 1 ~ 400
+	overdrawTicks = 20
+	#How much faster it flies (arrows also hit harder the faster they go)
+	# Default: 0.4
+	# Range: 0.0 ~ 5.0
+	velocity = 0.4
+	#How much harder it hits, on top
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	damage = 0.25
+	#The share of its gravity taken away (with any other lift, at most 0.9)
+	# Default: 0.5
+	# Range: 0.0 ~ 0.9
+	lift = 0.5
+	#Ticks before the next, from when it's loosed
+	# Default: 300
+	# Range: 0 ~ 12000
+	cooldown = 300
+	#Exhaustion per charged shot
+	# Default: 0.2
+	# Range: 0.0 ~ 20.0
+	hunger = 0.2
+	#Durability lost per charged shot
+	# Default: 1
+	# Range: 0 ~ 100
+	wear = 1
+
+#Crossbow quickload (combat/RangedAbilities, b609): attack while loading to load at once
+[quickload]
+	#Ticks of Focused I it gives
+	# Default: 600
+	# Range: 0 ~ 12000
+	focusTicks = 600
+	#Ticks before the next
+	# Default: 600
+	# Range: 0 ~ 12000
+	cooldown = 600
+	#Exhaustion per quickload
+	# Default: 0.1
+	# Range: 0.0 ~ 20.0
+	hunger = 0.1
+
+#Hurt cooldowns that match the weapon (combat/HitCooldowns): a player's hit leaves its target protected
+#only for the weapon's own interval (its swing, draw, charge or refire), not vanilla's half second
+[hitCooldown]
+	#Off: every hit leaves vanilla's 10 ticks
+	enabled = true
+	#The shortest it can be, ticks (vanilla's is 10)
+	# Default: 2
+	# Range: 1 ~ 10
+	floor = 2
+
+#Mobs building trait stacks (combat/MobStacks, Hunter 2026-12-01): a mob's weapon, bow and armour build
+#stacks as a player's do, for the traits whose payoff works on a mob; softer where it would be brutal
+[mobStacks]
+	#Off: only players build trait stacks
+	enabled = true
+	#Armor Annihilator (depleted uranium): a mob's proc chance, times the player's
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	annihilatorChance = 0.5
+	#A mob's full Annihilator leaves Dented and Shredded at this level (a player's: III)
+	# Default: 2
+	# Range: 1 ~ 5
+	annihilatorLevel = 2
+	#...for this many seconds (a player's: 60)
+	# Default: 30
+	# Range: 1 ~ 600
+	annihilatorSeconds = 30
+	#How much of the stacks' attack and draw speed a mob gets (1: all of it, as a player)
+	#(a mob's blow and draw keep their own beat; this shortens them)
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	speed = 1.0
+	#A mob whose item fills sounds once and glints in the material's colour while it's full
+	cue = true
