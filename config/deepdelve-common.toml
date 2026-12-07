@@ -20,6 +20,23 @@
 	#density and no further, in spring, where a tree has room and 15 blocks from any build
 	#(farming/SaplingRegrowth, docs/Sapling Regrowth.md)
 	saplingRegrowth = true
+	#How many links join the strata (the ramps, chimneys and tubes from stratum 1 to 2, 2 to 3 and
+	#3 to 4, and the ways up out of stratum 7's halls): 1 is about one every 130 blocks, 2 twice as
+	#many. Read when a world is made and saved with it, so changing it affects new worlds only
+	#(world/StrataLinkDensity; docs/Cave Biomes.md, "Links between the strata")
+	# Default: 2.0
+	# Range: 0.25 ~ 4.0
+	strataLinkDensity = 2.0
+	#Clean where two strata's caves meet: open floors a block or two thick between them, lone
+	#posts and ledges a block thick, fill slits a block high (world/feature/StrataSeamsFeature).
+	#Costs some time for each chunk made; off, the caves meet as their shapes leave them
+	strataSeams = true
+	#How many springs the strata's caves get, times the usual: water, brine, oil, mercury, acid, lava
+	#and molten iron by stratum, and stratum 2's frozen falls (world/feature/StrataSpringsFeature;
+	#docs/Cave Biomes.md, "Springs"). 0 for none; affects chunks made after the change
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	strataSprings = 1.0
 
 #Heat settings (docs/Hot Metal.md)
 [heat]
@@ -104,6 +121,12 @@
 	#rivers and the Nether's lava sea stay endless). Off: they flow as in vanilla.
 	#The mod's gases follow the finite rules either way.
 	experimentalFiniteFluids = true
+	#EXPERIMENTAL (b780): how finite water and the thin liquids settle, with finite fluids on.
+	#BLOCKS: block by block, each block sharing with its neighbours (the model so far).
+	#BODIES: a connected pool settles flat all at once, and pours off a lip as a stream until it's down
+	#to it. Lava, molten metals, thick liquids and gases settle by BLOCKS either way for now.
+	#Allowed Values: BLOCKS, BODIES
+	model = "BLOCKS"
 
 #Mining: how long a block takes grows with its band (event/BandMiningSpeed)
 [mining]

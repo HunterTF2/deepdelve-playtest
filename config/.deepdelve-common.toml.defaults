@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Sun Dec 06 23:16:28 EST 2026
+#Mon Dec 07 17:13:29 EST 2026
 aimReticle.enabled=true
 combat.aimGrace=20.0
 combat.armorAbilityToggle=false
@@ -15,6 +15,7 @@ effectDisplay.screenCues=true
 effectDisplay.targetRow=true
 effectDisplay.vanillaSwirls=false
 fluids.experimentalFiniteFluids=true
+fluids.model=BLOCKS
 fluids.rainRefillsWater=true
 fluids.waterEvaporates=true
 heat.foundryThermalShock=false
@@ -142,6 +143,9 @@ weather.windPutsOutLights=true
 weather.windSound=true
 weather.windVisuals=true
 worldgen.saplingRegrowth=true
+worldgen.strataLinkDensity=2.0
+worldgen.strataSeams=true
+worldgen.strataSprings=1.0
 worldgen.titaniumOreMaxY=32
 worldgen.titaniumOreMinY=-32
 worldgen.titaniumOreVeinSize=6
