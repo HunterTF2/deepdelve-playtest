@@ -235,7 +235,7 @@
 #Weather (docs/Weather.md): switches for its parts, all on by default
 [weather]
 	#Client: storms, dust walls and fog banks drawn on the horizon (weather/client/StormVisuals)
-	horizonVisuals = true
+	horizonVisuals = false
 	#Severe winds push exposed players and mobs (weather/WindEffects)
 	windPush = true
 	#Strong winds make arrows, thrown things and dropped items drift (weather/WindEffects)
