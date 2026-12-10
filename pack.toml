@@ -1,12 +1,12 @@
 name = "DeepDelve Playtest"
 author = "Hunter"
-version = "0.3.17c"
+version = "0.4.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ce3d62fdcbd716dc5432b1d8d90ee75c8a511cc6a38876b5e5382e99d99737ab"
+hash = "455aabe1864b2db718ef9c16e549ed2b9638c03b81b88d46ab8ac9215ea789e9"
 
 [versions]
 minecraft = "26.2"
