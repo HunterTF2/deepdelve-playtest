@@ -126,7 +126,7 @@
 	#BODIES: a connected pool settles flat all at once, and pours off a lip as a stream until it's down
 	#to it. Lava, molten metals, thick liquids and gases settle by BLOCKS either way for now.
 	#Allowed Values: BLOCKS, BODIES
-	model = "BLOCKS"
+	model = "BODIES"
 
 #Mining: how long a block takes grows with its band (event/BandMiningSpeed)
 [mining]

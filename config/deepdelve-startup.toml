@@ -14,3 +14,12 @@
 	#experience nuggets (75% chance, as Create's own ore recipes do). Off, nothing makes them and
 	#the nugget and its block are hidden from JEI and the creative tabs. Needs a restart.
 	experienceNuggets = false
+
+[experimental]
+	#Varied bricks (b953): each brick block wears one of eight copies of its texture, the upper
+	#and lower halves shifted 4 to 6 pixels left or right, so a wall isn't one brick pattern over
+	#and over: every rock's bricks, cracked and mossy bricks, and vanilla's brick blocks in the
+	#palette's colours, with their stairs, slabs and walls. A built-in resource pack
+	#(resourcepacks/varied_bricks, written by tools/scripts/gen_varied_bricks.py), put on top of
+	#the others while this is true. Only the look changes; client side. Needs a restart.
+	variedBricks = false

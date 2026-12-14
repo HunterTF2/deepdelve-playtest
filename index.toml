@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/.deepdelve-abilities.toml.defaults"
-hash = "1d009213d0d4a330422a5f2177e1055af5f347a82e4c692fe21a5f18fb91259a"
+hash = "1e01c048caa3617ba0998e1b5f27a24f978df7ce320052c7f99edacdae532ce7"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "a6cf14968f41c60eb499b4f180cf96e8be05d548c72e8ac042a4116bc6928a42"
+hash = "bcb0078aa85c695adb1d43295082c0090cf961a842fa9f352b0dd6f4b405b6bf"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -64,11 +64,11 @@ hash = "9b82465c59b10609113c9a54b68e0b85d348037c752a944af254fac751b4df0e"
 
 [[files]]
 file = "config/deepdelve-common.toml"
-hash = "384f1c61252e6813a58af7aeb340e22aeab3bbaa0c54c7ba41f9c8ce2ad0a222"
+hash = "08cb5715b7e876b5244738fecfc991bc36dae45e30053e74c7f8c6d9e81a0bec"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
-hash = "c6e3e3286660a76ae3b3ce4b9193e4ee9362195cfc8dd13f0073eb45aea47dc8"
+hash = "c042f1b49673a210a38a57d3b91f8c8d25b6603370817f72a8fd73b6c62dd88f"
 
 [[files]]
 file = "config/deepdelve/abyss_ores.json"
@@ -228,7 +228,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "f91f06de0650c511f6e314e90d5b08214f2856585e730fbb18050cb4f3538c62"
+hash = "b746ecb6d0ab8794fdb1f0c3c97f2f4affa1f430c06c59dcd7bc54db960f68fc"
 metafile = true
 
 [[files]]
@@ -437,7 +437,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/deepdelve-photon.pw.toml"
-hash = "10f7e246656faa23c087286702398782fdf368592debbcc113dc73c0dbce3c6d"
+hash = "100d0e076224266c9198ef0b62289b28396a2eb1b35ecf5adcb414b099e0bda8"
 metafile = true
 
 [[files]]
