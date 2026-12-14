@@ -6,7 +6,7 @@ hash = "f07aa4e28dec31788110364e4cc4512b230e07492987aacfb7bb2c91496a00b3"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "f7560202b0c8a352a779764c460388b9202a8ab3b306d5647f63743f743a2948"
+hash = "4803ff391c6800d861e7bcb8372afc23ca7236e56d36c1a1043443cee5cf3535"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -228,7 +228,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "d14ff18e3b327d70af25662fc054ed098ab0358819273953f9e66063e9b6dabb"
+hash = "2a48475a127d4aace9f5920ab8fa572225b53108158954e30b3b9ce2d7d31cb0"
 metafile = true
 
 [[files]]
@@ -437,7 +437,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/deepdelve-photon.pw.toml"
-hash = "d6b1bfa2f8dfcbc279b74881c2bf04e05e5107189dad160142c50cf2ed5b5fe2"
+hash = "f785c518b297b504875ad0a7c97a705dfa559eef322e69ca2bf8cc29e041a3c1"
 metafile = true
 
 [[files]]
