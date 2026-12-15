@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Mon Dec 14 04:26:49 EST 2026
+#Mon Dec 14 19:20:32 EST 2026
 aimReticle.enabled=true
 combat.aimGrace=20.0
 combat.armorAbilityToggle=false
