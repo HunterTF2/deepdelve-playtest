@@ -1,8 +1,8 @@
 name = "DeepDelve"
-filename = "deepdelve-0.4.4b.jar"
+filename = "deepdelve-0.4.5.jar"
 side = "both"
 
 [download]
-url = "https://github.com/HunterTF2/deepdelve-playtest/releases/download/build-0.4.4b-20261214-042611/deepdelve-0.4.4b.jar"
+url = "https://github.com/HunterTF2/deepdelve-playtest/releases/download/build-0.4.5-20261214-191654/deepdelve-0.4.5.jar"
 hash-format = "sha256"
-hash = "aba8c8bacaf5d5c8e120d23d37625ec7996f6530dde3b05949f8a38425b1526d"
+hash = "feb928468b16e43a25a605d8a72c8552f3dd751ce5e40d6e91ff4e6406ae63bf"

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/.deepdelve-abilities.toml.defaults"
-hash = "1e01c048caa3617ba0998e1b5f27a24f978df7ce320052c7f99edacdae532ce7"
+hash = "8693f04c3d4a4834d1d3c594bc87ec4a89122b3205266a94adc7052bc6349119"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
@@ -228,7 +228,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "b746ecb6d0ab8794fdb1f0c3c97f2f4affa1f430c06c59dcd7bc54db960f68fc"
+hash = "a8adaa0b37cd5bb3feaf6e46bab90f694077c9b9073153d924c3ab386732a333"
 metafile = true
 
 [[files]]
@@ -437,7 +437,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/deepdelve-photon.pw.toml"
-hash = "100d0e076224266c9198ef0b62289b28396a2eb1b35ecf5adcb414b099e0bda8"
+hash = "c3fb1ea86c4cfdb48ac81f2e765258753d53655c1ffd41931a2783b8dce0d546"
 metafile = true
 
 [[files]]
