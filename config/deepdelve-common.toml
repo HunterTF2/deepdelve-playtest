@@ -585,3 +585,11 @@
 [aimReticle]
 	#Show it (off: vanilla's crosshair)
 	enabled = true
+
+#Building
+[building]
+	#A left click with a trowel picks a block you placed back up, as the item you placed,
+	#for this many seconds after you placed it (while it is just as you placed it). 0 turns it off
+	# Default: 60
+	# Range: 0 ~ 3600
+	trowelPickupSeconds = 60
