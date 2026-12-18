@@ -593,3 +593,20 @@
 	# Default: 60
 	# Range: 0 ~ 3600
 	trowelPickupSeconds = 60
+
+#Effigies: a mob's head on a sharpened stake, which scares that mob away (effigy/Effigies)
+[effigies]
+	#Minutes an effigy must stand, its chunk loaded, before it scares anything
+	# Default: 15
+	# Range: 0 ~ 1440
+	armMinutes = 15
+	#Minutes of terror a head gives before it wears out, counted per mob: ten mobs in reach use
+	#it ten times as fast. A zombie's or piglin's head then rots to a skull, which lasts as long
+	#again
+	# Default: 60
+	# Range: 1 ~ 100000
+	terrifyMinutes = 60
+	#Blocks across (each way) that an effigy reaches; half as far up and down
+	# Default: 16
+	# Range: 2 ~ 64
+	radius = 16

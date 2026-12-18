@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Tue Dec 15 23:26:50 EST 2026
+#Thu Dec 17 12:27:51 EST 2026
 aimReticle.enabled=true
 building.trowelPickupSeconds=60
 combat.aimGrace=20.0
@@ -15,6 +15,9 @@ effectDisplay.mobMarkers=true
 effectDisplay.screenCues=true
 effectDisplay.targetRow=true
 effectDisplay.vanillaSwirls=false
+effigies.armMinutes=15
+effigies.radius=16
+effigies.terrifyMinutes=60
 fluids.experimentalFiniteFluids=true
 fluids.model=BODIES
 fluids.rainRefillsWater=true
