@@ -6,7 +6,7 @@ hash = "3dcfc2cb58622864d8bc970892701360e8740c5b580b108d6bb2914517b44a76"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "07ef80ffa447580967336a29df70c264ad7e79b3b2694198708dcdded79b10be"
+hash = "4810b1a9983d49bde609107768d81b7f2414c8e3794ea79a8f7a15988a95471b"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -64,11 +64,11 @@ hash = "9b82465c59b10609113c9a54b68e0b85d348037c752a944af254fac751b4df0e"
 
 [[files]]
 file = "config/deepdelve-common.toml"
-hash = "5a621c53250987b6293d26c7205633a4a277b77100ffc33dc6eac91d585317bf"
+hash = "54e1886cbe05b6b3a7d0a0df60f37345ba7359763d6bcf0173337349e13acd10"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
-hash = "7456c6d3872c332859fd8b511ef1720b68c31b0371e6851467014eeaf702b337"
+hash = "c6e3e3286660a76ae3b3ce4b9193e4ee9362195cfc8dd13f0073eb45aea47dc8"
 
 [[files]]
 file = "config/deepdelve/abyss_ores.json"
@@ -824,7 +824,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "402266932c9056a45aab2f5a928402665287c5bc634d201b3eee4debeed8288b"
+hash = "f80be6c1cc9d9700b6f0fb40c00bab48cc1962b725f56ffe3e9a5f6f15c12664"
 metafile = true
 
 [[files]]

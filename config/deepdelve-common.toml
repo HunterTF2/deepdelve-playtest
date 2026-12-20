@@ -439,6 +439,19 @@
 	#Client: holding food or drink, a pulsing ghost on the health, food and water bars shows what
 	#eating it would do (client/FoodPreview; docs/HUD.md). Off: no ghost
 	eatPreview = true
+	#Client: decimal places on the health, food and water bars' numbers
+	#("14.5/20"), 0 to 3. Food and water hold fractions (half-point foods, 0.75-point work)
+	# Default: 0
+	# Range: 0 ~ 3
+	hudDecimals = 0
+	#Client: while sneaking, the bars' numbers show hudSneakDecimalCount
+	#places instead
+	hudSneakDecimals = false
+	#Client: decimal places while sneaking, 1 to 3, with hudSneakDecimals
+	#on (at or below hudDecimals, sneaking changes nothing)
+	# Default: 2
+	# Range: 1 ~ 3
+	hudSneakDecimalCount = 2
 
 	#The health bar
 	[hudLayout.healthBar]

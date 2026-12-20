@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Fri Dec 18 12:48:29 EST 2026
+#Sun Dec 20 07:11:59 EST 2026
 aimReticle.enabled=true
 building.trowelPickupSeconds=60
 combat.aimGrace=20.0
@@ -41,6 +41,9 @@ hudLayout.gauges.yOffset=0
 hudLayout.healthBar.shown=true
 hudLayout.healthBar.xOffset=0
 hudLayout.healthBar.yOffset=0
+hudLayout.hudDecimals=0
+hudLayout.hudSneakDecimalCount=2
+hudLayout.hudSneakDecimals=false
 hudLayout.lensWarning.shown=true
 hudLayout.lensWarning.xOffset=0
 hudLayout.lensWarning.yOffset=0
