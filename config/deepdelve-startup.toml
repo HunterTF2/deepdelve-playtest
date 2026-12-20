@@ -22,4 +22,4 @@
 	#palette's colours, with their stairs, slabs and walls. A built-in resource pack
 	#(resourcepacks/varied_bricks, written by tools/scripts/gen_varied_bricks.py), put on top of
 	#the others while this is true. Only the look changes; client side. Needs a restart.
-	variedBricks = false
+	variedBricks = true
