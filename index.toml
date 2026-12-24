@@ -824,7 +824,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "15e292683bd9f782096b8ae99f81c1aaef73e0a8955e7d42b4badfbf7f5c00a0"
+hash = "b6e2ef3ebe63aa16c373cb7f18d33ded1cc2f2a0d2719fafeec270c2beca733e"
 metafile = true
 
 [[files]]
