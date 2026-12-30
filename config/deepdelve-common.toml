@@ -21,12 +21,13 @@
 	#(farming/SaplingRegrowth, docs/Sapling Regrowth.md)
 	saplingRegrowth = true
 	#How many links join the strata (the ramps, chimneys and tubes from stratum 1 to 2, 2 to 3 and
-	#3 to 4, and the ways up out of stratum 7's halls): 1 is about one every 130 blocks, 2 twice as
-	#many. Read when a world is made and saved with it, so changing it affects new worlds only
+	#3 to 4, and the ways up out of stratum 7's halls): 1 is about one every 130 blocks, 3 (the
+	#default since 2026-12-29; 2 before) three times as many. Read when a world is made and saved
+	#with it, so changing it affects new worlds only
 	#(world/StrataLinkDensity; docs/Cave Biomes.md, "Links between the strata")
-	# Default: 2.0
+	# Default: 3.0
 	# Range: 0.25 ~ 4.0
-	strataLinkDensity = 2.0
+	strataLinkDensity = 3.0
 	#Clean where two strata's caves meet: open floors a block or two thick between them, lone
 	#posts and ledges a block thick, fill slits a block high (world/feature/StrataSeamsFeature).
 	#Costs some time for each chunk made; off, the caves meet as their shapes leave them

@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Mon Dec 28 23:26:25 EST 2026
+#Wed Dec 30 04:31:36 EST 2026
 aimReticle.enabled=true
 building.trowelPickupSeconds=60
 combat.aimGrace=20.0
@@ -150,7 +150,7 @@ weather.windPutsOutLights=true
 weather.windSound=true
 weather.windVisuals=true
 worldgen.saplingRegrowth=true
-worldgen.strataLinkDensity=2.0
+worldgen.strataLinkDensity=3.0
 worldgen.strataSeams=true
 worldgen.strataSprings=1.0
 worldgen.titaniumOreMaxY=32

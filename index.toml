@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/.deepdelve-abilities.toml.defaults"
-hash = "aaa00a2f6ed6e8b63c96b0cdcb1245f3a33169b1814fd08ec14d4196b9412bb0"
+hash = "631b654984d4da6c6264c0bf4ea9a158221a229ce92548f73c50929f5bfc7f3e"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "e31f7138be1f64bd39675164a0ba3d8145a082b33adaae00e56bf68924443e7c"
+hash = "34cded822a7f32e5c9849356659de69b26baab98d5defd62ebc9692c4f0b9095"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -64,7 +64,7 @@ hash = "9b82465c59b10609113c9a54b68e0b85d348037c752a944af254fac751b4df0e"
 
 [[files]]
 file = "config/deepdelve-common.toml"
-hash = "54e1886cbe05b6b3a7d0a0df60f37345ba7359763d6bcf0173337349e13acd10"
+hash = "f72592b64b4319dc3fcf54b29a07e8f9f9c82ca220eef717bd238efe1f3ea021"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
@@ -745,7 +745,7 @@ hash = "9be91e4ec4a306c46408b1a272110904a18a57c07b1827740709efc79fada466"
 
 [[files]]
 file = "config/worldedit/worldedit.properties"
-hash = "a533b7950ea26ca63bf4bdc40a283b6307ad8f8f76336db5573b091d75652130"
+hash = "f883937834ecb74520e0c67ee254a096b27848706ae992dddd6fbc562139950b"
 
 [[files]]
 file = "mods/advancedcoreinfo-neoforge-26-2-1-5-0.pw.toml"
@@ -824,7 +824,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "43826eec37987c1b2df093f205d26764bf4b8d35ca4d0d033816b425521cc648"
+hash = "3a61db57f14899edfbfd1d7bb25cf3993651d8d809594d12bc48d4ee56d60605"
 metafile = true
 
 [[files]]
@@ -1043,7 +1043,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/deepdelve-photon.pw.toml"
-hash = "e551c9a19dcc9cdab8829a3ef0756bfc6331f824db0d54d6770bb8d924f4c9c4"
+hash = "d8be6d1e65ffd77258195074abf88754cf77964a394b5f39f762d71a2bb31e11"
 metafile = true
 
 [[files]]
