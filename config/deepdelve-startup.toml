@@ -14,3 +14,16 @@
 	#experience nuggets (75% chance, as Create's own ore recipes do). Off, nothing makes them and
 	#the nugget and its block are hidden from JEI and the creative tabs. Needs a restart.
 	experienceNuggets = false
+
+[experimental]
+	#PROTOTYPE. Block light falls off by 1 every 2 blocks instead of every block, so a light can
+	#reach up to 30 blocks. Light sources and every light reading are converted, so at lightReach
+	#1.0 the world looks and plays as it does with this off. Sky light is unchanged.
+	#Must match on the server and every client. A world's saved light belongs to the setting it
+	#was lit with: use a new world after changing this. Needs a restart.
+	halfLightFalloff = false
+	#With halfLightFalloff on: how far block light reaches, as a share of vanilla's reach (a torch
+	#lights 14 blocks at 1.0, 21 at 1.5, and reaches its full 28 at 2.0). Needs a restart.
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	lightReach = 1.0
