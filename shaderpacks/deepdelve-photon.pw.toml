@@ -5,4 +5,4 @@ side = "client"
 [download]
 url = "https://github.com/HunterTF2/deepdelve-playtest/releases/download/external/DeepDelve-Photon.zip"
 hash-format = "sha256"
-hash = "91895ef343a8c7932d4886b22ab39a9046802b6d37278b71c878a7009c05331d"
+hash = "9b88323685509cc001c9c52fcd5f011ddc33f647ed03cb2f8bbc0bc3708dd80b"
