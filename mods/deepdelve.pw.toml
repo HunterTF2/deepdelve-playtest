@@ -3,6 +3,6 @@ filename = "deepdelve-0.5.5b.jar"
 side = "both"
 
 [download]
-url = "https://github.com/HunterTF2/deepdelve-playtest/releases/download/build-0.5.5b-20270102-102941/deepdelve-0.5.5b.jar"
+url = "https://github.com/HunterTF2/deepdelve-playtest/releases/download/build-0.5.5b-20270102-112645/deepdelve-0.5.5b.jar"
 hash-format = "sha256"
-hash = "faa8bfd7f7bdf774636584d8d342ecd6f1aae1f0d6dcc4214ea39908d7e828d5"
+hash = "2e875a982a7d46da97ef9c8078a1236a64f160c4abe54afb69b4a72e6c7f7d91"
