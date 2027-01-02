@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/.deepdelve-abilities.toml.defaults"
-hash = "f7a15778d72d1a0eacbb5c8003d7f73156a5c16cde8e4087f29825274076d2c5"
+hash = "aa1d1814923accb20d1d096ee93bf7a2c66e70669e18cb266bdc6326e8bd92d0"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "e6cdb74175c20c0d4e93da697a2275c80abbb51bdd00e6d02820fc2b2f2b3ab4"
+hash = "a3b5b1e3bc32cb010c0f881a9a5e2671dec6179c844f7c3f50398d34acfa9252"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -148,7 +148,15 @@ file = "config/sodium-mixins.properties"
 hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
+file = "config/spark/config.json"
+hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
+
+[[files]]
 file = "config/spark/tmp-client/about.txt"
+hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
+
+[[files]]
+file = "config/spark/tmp/about.txt"
 hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
 
 [[files]]
@@ -749,7 +757,7 @@ hash = "9be91e4ec4a306c46408b1a272110904a18a57c07b1827740709efc79fada466"
 
 [[files]]
 file = "config/worldedit/worldedit.properties"
-hash = "009dd9701e0af8f54f2dfa5c273c8d5a3b5730c770f4222ce6bcb43f4e0d1c50"
+hash = "f2552c5990a6c371feae2b767f75b2b536146c64b0b9dbb221b8845de31b28cc"
 
 [[files]]
 file = "mods/advancedcoreinfo-neoforge-26-2-1-5-0.pw.toml"
@@ -828,7 +836,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "9c7b43162fe126fc9fffab04ec8d7ae3ad44a62abf791b700145cf16f29a8a1c"
+hash = "3bd989a040e710dd3d33a8114a2ac12aff1efe9d6e4811c573fa17a8a69e7afe"
 metafile = true
 
 [[files]]
@@ -1057,7 +1065,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/deepdelve-photon.pw.toml"
-hash = "e17738ecbe7971a5a19bbacda54ffd9544c59d740a53577c3786dd0fc760dedc"
+hash = "4bdfb3fcbc5c5bced6ea3ee65a3ce27a0a2d45184e2480ac813e4ef32e6eda9f"
 metafile = true
 
 [[files]]

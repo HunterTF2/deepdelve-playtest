@@ -1,5 +1,5 @@
 #DeepDelve's defaults when this config last loaded (config/ConfigDefaults). Don't edit.
-#Sat Jan 02 10:35:04 EST 2027
+#Sat Jan 02 11:32:39 EST 2027
 aimReticle.enabled=true
 building.trowelPickupSeconds=60
 combat.aimGrace=20.0
