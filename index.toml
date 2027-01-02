@@ -6,7 +6,7 @@ hash = "f7a15778d72d1a0eacbb5c8003d7f73156a5c16cde8e4087f29825274076d2c5"
 
 [[files]]
 file = "config/.deepdelve-common.toml.defaults"
-hash = "50bdba183988a329290a061a993b9ed0b2a500b866d21e73003ccdfe43d2e9f4"
+hash = "990eee326d7a8a801997040cfb7fce2592ddc891c962f60d1cb2be166cc82550"
 
 [[files]]
 file = "config/ali/ali_common.json"
@@ -64,7 +64,7 @@ hash = "9b82465c59b10609113c9a54b68e0b85d348037c752a944af254fac751b4df0e"
 
 [[files]]
 file = "config/deepdelve-common.toml"
-hash = "f72592b64b4319dc3fcf54b29a07e8f9f9c82ca220eef717bd238efe1f3ea021"
+hash = "c493b9ff0618b8b5947e15946f390458c1cbf87c32f47904a45d794e643054f9"
 
 [[files]]
 file = "config/deepdelve-startup.toml"
@@ -146,6 +146,10 @@ hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
 [[files]]
 file = "config/sodium-mixins.properties"
 hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+
+[[files]]
+file = "config/spark/tmp-client/about.txt"
+hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
 
 [[files]]
 file = "config/terralith.json"
@@ -824,7 +828,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "de29714b52ab32636bcbff7915063a96145321e33a3443a9f52bb6db726d89ce"
+hash = "23d83ff66ec2d2bd191e9cf5db7baa317ad6c9c051f9ed74e681f6a1549f167d"
 metafile = true
 
 [[files]]
@@ -1053,7 +1057,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/deepdelve-photon.pw.toml"
-hash = "122fd97f4ef56ea44c021cc36422baeb3957bca44405a6ce47a24fe3f1975c90"
+hash = "f08b7224891e94cf1b72deb29d249169a288e76857cfab049d616fe8685b6e64"
 metafile = true
 
 [[files]]
