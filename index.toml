@@ -824,7 +824,7 @@ metafile = true
 
 [[files]]
 file = "mods/deepdelve.pw.toml"
-hash = "cf0ee4d480edb73a2b261c5d49c7d03d05819668acfeaf0348f91b632d7e024f"
+hash = "de29714b52ab32636bcbff7915063a96145321e33a3443a9f52bb6db726d89ce"
 metafile = true
 
 [[files]]
@@ -840,6 +840,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling-neoforge-1-11-2-mc26-2.pw.toml"
 hash = "d717f211778683a1e3c98deab45c7061d124812569a8f21328fbe56172f0d96f"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-neoforge-1-12-3-mc26-2.pw.toml"
+hash = "cb64439601d568e243191d32eb73b61902cd3c10efdfec40cddfb9490c983b51"
 metafile = true
 
 [[files]]
@@ -985,6 +990,11 @@ metafile = true
 [[files]]
 file = "mods/sodium-neoforge-0-9-1-mc26-2.pw.toml"
 hash = "6dce38e217c6b652012182ecb9ff0ace868363e189e8c091ee220e86aa981ee8"
+metafile = true
+
+[[files]]
+file = "mods/spark-1-10-199-neoforge.pw.toml"
+hash = "2bae9ae2675cff39d892ea1def6066ebc3cb6026391323c86bf2ca912b1f03a1"
 metafile = true
 
 [[files]]
